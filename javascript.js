@@ -27,7 +27,7 @@ const når du definerer variablene.
 // Skriv koden for oppgave 2 her
 const name = "julius";
 let tlf = 12345678;
-let isFlying = "false";
+let isFlying = false;
 let primeNumbers = [1, 3, 5, 7, 11, 13];
 
 console.log(`
